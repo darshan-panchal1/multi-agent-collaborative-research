@@ -1,0 +1,12 @@
+# AutoGen v0.4 Core Packages 
+autogen-agentchat>=0.4.0     # High-level agent chat API
+autogen-ext[openai]>=0.4.0   # Extensions for OpenAI-compatible APIs (includes Groq)
+
+# arXiv API Client
+arxiv>=2.1.0     
+
+python-dotenv>=1.0.0         
+typing-extensions>=4.5.0    
+
+aiohttp>=3.9.0               # Async HTTP client (used by autogen)
+pydantic>=2.0.0              # Data validation (used by autogen)
